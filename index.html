@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mr. WashWala - Premium Laundry & Dry Cleaning Service. Same-day pickup and delivery at your doorstep across Mysuru.">
+    <meta name="keywords" content="laundry service, dry cleaning, Mysuru, Mr WashWala, premium laundry">
+    <meta name="author" content="Mr. WashWala">
+    <title>Mr. WashWala - Premium Laundry & Dry Cleaning Service</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Loading your laundry service...</p>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar sticky-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/logo.png" alt="Mr. WashWala Logo" class="logo-img logo-img-large">
+                <span class="logo-text"><span class="logo-mr">Mr.</span><span class="logo-wash">WashWala</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#pricing" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#cart" class="nav-link">Cart <span id="cart-count" class="cart-badge">0</span></a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div id="canvas-hero" class="hero-gradient-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Fresh Clothes Delivered to Your Doorsteps</h1>
+            <p class="hero-subtitle">Fast, Premium Laundry and Dry Cleaning at Your Doorstep</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" id="pickup-btn">Book Pickup</button>
+                <button class="btn btn-secondary" id="services-btn">View Services</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-icon">↓</div>
+        </div>
+    </section>
+
+    <!-- Pricing Section (Moved Here) -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <h2 class="section-title">Our Premium Services & Pricing</h2>
+            <p class="section-subtitle">Transparent pricing with no hidden charges</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="zoom-in">
+                    <h3>Wash & Fold</h3>
+                    <p class="pricing-unit">per kg</p>
+                    <p class="pricing-amount">₹49</p>
+                    <ul class="pricing-features">
+                        <li>✓ Professional washing</li>
+                        <li>✓ Gentle drying</li>
+                        <li>✓ Neat folding</li>
+                    </ul>
+                    <div class="btn-container">
+                        <button class="btn btn-primary add-btn" data-service="Wash & Fold" data-price="49" data-unit="kg">Add to Cart</button>
+                        <div class="quantity-control" style="display: none;">
+                            <button class="qty-decrease" data-service="Wash & Fold">−</button>
+                            <span class="qty-display" data-service="Wash & Fold">0</span>
+                            <button class="qty-increase" data-service="Wash & Fold">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="featured-badge">Popular</div>
+                    <h3>Dry Cleaning</h3>
+                    <p class="pricing-unit">per item</p>
+                    <p class="pricing-amount">₹39</p>
+                    <ul class="pricing-features">
+                        <li>✓ Delicate care</li>
+                        <li>✓ Stain removal</li>
+                        <li>✓ Professional pressing</li>
+                    </ul>
+                    <div class="btn-container">
+                        <button class="btn btn-primary add-btn" data-service="Dry Cleaning" data-price="39" data-unit="item">Add to Cart</button>
+                        <div class="quantity-control" style="display: none;">
+                            <button class="qty-decrease" data-service="Dry Cleaning">−</button>
+                            <span class="qty-display" data-service="Dry Cleaning">0</span>
+                            <button class="qty-increase" data-service="Dry Cleaning">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-card" data-aos="zoom-in" data-aos-delay="200">
+                    <h3>Premium Bedding</h3>
+                    <p class="pricing-unit">per set</p>
+                    <p class="pricing-amount">₹129</p>
+                    <ul class="pricing-features">
+                        <li>✓ Deep cleaning</li>
+                        <li>✓ Fabric care</li>
+                        <li>✓ Fresh delivery</li>
+                    </ul>
+                    <div class="btn-container">
+                        <button class="btn btn-primary add-btn" data-service="Premium Bedding" data-price="129" data-unit="set">Add to Cart</button>
+                        <div class="quantity-control" style="display: none;">
+                            <button class="qty-decrease" data-service="Premium Bedding">−</button>
+                            <span class="qty-display" data-service="Premium Bedding">0</span>
+                            <button class="qty-increase" data-service="Premium Bedding">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-card" data-aos="zoom-in" data-aos-delay="300">
+                    <h3>Steam Press</h3>
+                    <p class="pricing-unit">per item</p>
+                    <p class="pricing-amount">₹79</p>
+                    <ul class="pricing-features">
+                        <li>✓ Professional pressing</li>
+                        <li>✓ Crease removal</li>
+                        <li>✓ Perfect finish</li>
+                    </ul>
+                    <div class="btn-container">
+                        <button class="btn btn-primary add-btn" data-service="Steam Press" data-price="79" data-unit="item">Add to Cart</button>
+                        <div class="quantity-control" style="display: none;">
+                            <button class="qty-decrease" data-service="Steam Press">−</button>
+                            <span class="qty-display" data-service="Steam Press">0</span>
+                            <button class="qty-increase" data-service="Steam Press">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-card" data-aos="zoom-in" data-aos-delay="400">
+                    <h3>Shoe Cleaning</h3>
+                    <p class="pricing-unit">per pair</p>
+                    <p class="pricing-amount">₹125</p>
+                    <ul class="pricing-features">
+                        <li>✓ Deep cleaning</li>
+                        <li>✓ Protective coating</li>
+                        <li>✓ Like new look</li>
+                    </ul>
+                    <div class="btn-container">
+                        <button class="btn btn-primary add-btn" data-service="Shoe Cleaning" data-price="125" data-unit="pair">Add to Cart</button>
+                        <div class="quantity-control" style="display: none;">
+                            <button class="qty-decrease" data-service="Shoe Cleaning">−</button>
+                            <span class="qty-display" data-service="Shoe Cleaning">0</span>
+                            <button class="qty-increase" data-service="Shoe Cleaning">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Mr. WashWala?</h2>
+            <p class="section-subtitle">Experience premium laundry service excellence with our commitment to quality</p>
+            
+            <div class="why-choose-intro" data-aos="fade-up">
+                <p>Mr. WashWala is Mysuru's most trusted laundry service, combining years of expertise with cutting-edge technology and a passionate team dedicated to perfection. We've earned the trust of thousands of customers across the city by delivering exceptional quality, lightning-fast service, and transparent pricing that no other provider can match. Every garment receives premium care with eco-friendly practices, making us not just the best choice for your clothes, but also for the environment.</p>
+            </div>
+
+            <div class="why-choose-grid">
+                <div class="why-card" data-aos="fade-right">
+                    <div class="why-icon">⚡</div>
+                    <h3>Lightning-Fast Service</h3>
+                    <p>Same-day pickup and delivery at your doorstep in under 2 hours. We understand your busy schedule and make laundry hassle-free. No waiting, no delays—just fresh, clean clothes delivered exactly when you need them.</p>
+                </div>
+                <div class="why-card" data-aos="fade-right" data-aos-delay="100">
+                    <div class="why-icon">✨</div>
+                    <h3>Premium Quality Guarantee</h3>
+                    <p>ISO-certified facilities with state-of-the-art equipment ensure impeccable care. Every garment is treated with expert precision and attention to detail. Our trained professionals use premium fabrics-safe products to preserve the quality and longevity of your clothes.</p>
+                </div>
+                <div class="why-card" data-aos="fade-right" data-aos-delay="200">
+                    <div class="why-icon">🛡️</div>
+                    <h3>Trusted & Transparent</h3>
+                    <p>Zero hidden charges. Upfront pricing, real-time order tracking, and 100% customer satisfaction guarantee on all services. We believe in complete transparency—know exactly what you're paying for and track your order at every step.</p>
+                </div>
+                <div class="why-card" data-aos="fade-right" data-aos-delay="300">
+                    <div class="why-icon">👑</div>
+                    <h3>Premium Experience</h3>
+                    <p>Your clothes deserve luxury treatment. We use premium fabrics care products and handle delicates with white-glove service standards. From silk to wool, from formal wear to everyday comfort—everything gets the premium care it deserves.</p>
+                </div>
+                <div class="why-card" data-aos="fade-right" data-aos-delay="400">
+                    <div class="why-icon">🌍</div>
+                    <h3>Eco-Friendly Practices</h3>
+                    <p>We're committed to sustainability with eco-friendly detergents and water-conservation techniques. Enjoy premium laundry services while caring for the environment—clean clothes and a clean planet.</p>
+                </div>
+                <div class="why-card" data-aos="fade-right" data-aos-delay="500">
+                    <div class="why-icon">💙</div>
+                    <h3>Exceptional Customer Care</h3>
+                    <p>Dedicated customer support available 24/7 via WhatsApp, phone, and email. Our friendly team is always ready to help with special requests, custom care instructions, or any concerns. Your satisfaction is our success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section with Parallax -->
+    <section id="cart" class="cart-section">
+        <div class="parallax-bg" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 600%22><defs><linearGradient id=%22grad%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%2327187E;stop-opacity:0.1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23F7F7FF;stop-opacity:0.1%22 /></linearGradient></defs><rect width=%221200%22 height=%22600%22 fill=%22url(%23grad)%22/></svg>')"></div>
+        <div class="container">
+            <h2 class="section-title">Your Shopping Cart</h2>
+            
+            <div class="cart-wrapper">
+                <div class="cart-items-container">
+                    <div id="cart-items" class="cart-items">
+                        <div class="empty-cart">
+                            <p>Your cart is empty</p>
+                            <p class="empty-cart-subtitle">Add services to get started</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Delivery Charge:</span>
+                        <span id="delivery-charge">Free</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="total">₹0</span>
+                    </div>
+                    <button class="btn btn-primary" id="checkout-btn" onclick="goToCheckout()">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            
+            <div class="testimonials-carousel">
+                <div class="testimonial-card" data-aos="fade-up">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Mr. WashWala provides exceptional laundry service! My clothes always come back fresh and perfectly folded. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <h4>Rajesh Kumar</h4>
+                        <p>Verified Customer</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Same-day delivery is a game changer! I no longer have to worry about laundry. Keep up the great work!"</p>
+                    <div class="testimonial-author">
+                        <h4>Priya Sharma</h4>
+                        <p>Verified Customer</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Best laundry service in Mysuru. Professional, affordable, and reliable. I've been using them for 6 months!"</p>
+                    <div class="testimonial-author">
+                        <h4>Amit Patel</h4>
+                        <p>Verified Customer</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Their shoe cleaning service is outstanding! My sneakers look brand new. Definitely worth trying!"</p>
+                    <div class="testimonial-author">
+                        <h4>Sneha Desai</h4>
+                        <p>Verified Customer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-card" data-aos="fade-right">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:8088980347">+91 80889 80347</a></p>
+                        <p class="contact-label">Available everyday</p>
+                    </div>
+
+                    <div class="contact-card whatsapp-card" data-aos="fade-right" data-aos-delay="100">
+                        <h3>💬 WhatsApp</h3>
+                        <p><a href="https://wa.me/918088980347?text=Hi%20Mr.%20WashWala%2C%20I%20want%20to%20know%20about%20your%20services" target="_blank">Chat with us</a></p>
+                        <p class="contact-label">Quick responses guaranteed</p>
+                    </div>
+
+                    <div class="contact-card" data-aos="fade-right" data-aos-delay="200">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:mrwashwala@gmail.com">mrwashwala@gmail.com</a></p>
+                        <p class="contact-label">We'll reply within 24 hours</p>
+                    </div>
+
+                    <div class="contact-card" data-aos="fade-right" data-aos-delay="300">
+                        <h3>📍 Location</h3>
+                        <p>Mr. WashWala<br>12, Vani Vilas Layout<br>Stage 2, Vijaynagar<br>Mysuru, Karnataka 570017</p>
+                        <p class="contact-label">Open everyday</p>
+                    </div>
+                </div>
+
+                <div class="map-container" data-aos="fade-left">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.8567256363836!2d75.34566!3d12.29503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf431fb80fffff%3A0x9c7f6b8a8c8c8c8c!2sVijay%20Nagar%2C%20Mysuru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="400" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeCheckout()">&times;</button>
+            <h2>Booking & Checkout</h2>
+            
+            <form id="checkout-form" onsubmit="submitOrder(event)">
+                <div class="form-group">
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" id="full-name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" required placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pickup-date">Pickup Date *</label>
+                        <input type="date" id="pickup-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pickup-time">Pickup Time *</label>
+                        <input type="time" id="pickup-time" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Delivery Address *</label>
+                    <textarea id="address" required placeholder="Enter your complete address" rows="3"></textarea>
+                </div>
+
+                <div class="checkout-summary">
+                    <h3>Order Summary</h3>
+                    <div id="order-summary"></div>
+                    <div class="summary-total">
+                        <strong>Total Amount: <span id="final-total">₹0</span></strong>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Confirm Order</button>
+                <button type="button" class="btn btn-secondary btn-block" onclick="closeCheckout()">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Tracking Modal -->
+    <div id="tracking-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeTracking()">&times;</button>
+            <h2>Track Your Order</h2>
+            <div id="tracking-content"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>
+    <span class="footer-logo-mr">Mr.</span>
+    <span class="footer-logo-wash">WashWala</span>
+</h4>
+                    <p>We are the BEST and THE FASTEST laundry service provider IN THE CITY. Delivering premium laundry solutions across Mysuru with care and excellence.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/mr.washwala" target="_blank" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2m-.3 2C5.1 4 4 5.1 4 6.5v11c0 1.4 1.1 2.5 2.5 2.5h11c1.4 0 2.5-1.1 2.5-2.5v-11c0-1.4-1.1-2.5-2.5-2.5h-11M12 7a5 5 0 110 10 5 5 0 010-10m0 2a3 3 0 100 6 3 3 0 000-6m5.5-3.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wash & Fold</a></li>
+                        <li><a href="#services">Dry Cleaning</a></li>
+                        <li><a href="#services">Steam Press</a></li>
+                        <li><a href="#services">Premium Bedding</a></li>
+                        <li><a href="#services">Shoe Cleaning</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><a href="tel:8088980347">+91 80889 80347</a></li>
+                        <li><a href="mailto:mrwashwala@gmail.com">mrwashwala@gmail.com</a></li>
+                        <li>Mysuru, Karnataka</li>
+                        <li>Open everyday</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mr. WashWala. All rights reserved.</p>
+                <p>Premium Laundry & Dry Cleaning Service - Delivering Excellence</p>
+            </div>
+    
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
